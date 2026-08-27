@@ -15,7 +15,7 @@ This is my digital business card website, designed to showcase my professional i
 - **Responsive design** that works on all devices
 
 ## 🚀 Live Demo
-[View the live site here](https://your-deployment-link-here.com)
+[View the live site here](https://ckiama.github.io/mctaba-project/)
 
 ## 📸 Screenshots
 ### Desktop View
